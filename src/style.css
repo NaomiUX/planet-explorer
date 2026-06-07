@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #020617;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+
+canvas {
+  display: block;
+  position: fixed;
+  inset: 0;
+}
+#info-panel {
+  position: fixed;
+  right: 24px;
+  top: 24px;
+  width: 280px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(2, 6, 23, 0.78);
+  color: white;
+  font-family: Inter, Arial, sans-serif;
+  border: 1px solid rgba(125, 211, 252, 0.35);
+  backdrop-filter: blur(14px);
+  z-index: 10;
+}
+
+#info-panel h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+#info-panel p {
+  margin: 0;
+  color: #cbd5e1;
+  line-height: 1.5;
+}
+
+.hidden {
+  display: none;
+}
